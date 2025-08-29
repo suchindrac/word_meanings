@@ -1,0 +1,26 @@
+$ ./run suchendra01041979 n
+7
+$ ./run chandrahas13081943 n
+7
+$ ./run shakuntala12141934 n
+7
+$ ./run narendra04241965 n
+7
+$ ./run durga 
+7
+$ ./run kali 
+7
+$ ./run artificial
+7
+$ ./run intelligence
+7
+$ ./run artificial n
+7
+$ ./run intelligence n
+7
+
+MacBook-Pro:src suchivaish$ ./run vishnu
+8
+MacBook-Pro:src suchivaish$ ./run vishnu n
+3
+
